@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Kerala Tourism</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="logo">Kerala Tourism</div>
+        <ul class="nav-links">
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('destinations') }}">Destinations</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+            <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="simple-page page-banner">
+        <span class="section-tag">Our Story</span>
+        <h1>About Kerala Tourism</h1>
+        <p>Kerala Tourism is a simple tourism website created to showcase the natural beauty and peaceful travel experiences of Kerala.</p>
+    </section>
+
+    <section class="info-panel">
+        <div class="info-card">
+            <h3>Nature</h3>
+            <p>Kerala is filled with green hills, rivers, waterfalls, backwaters, and beaches.</p>
+        </div>
+        <div class="info-card">
+            <h3>Culture</h3>
+            <p>Traditional dance, local food, festivals, and warm hospitality make Kerala special.</p>
+        </div>
+        <div class="info-card">
+            <h3>Experience</h3>
+            <p>From houseboats to hill stations, Kerala offers calm and memorable travel moments.</p>
+        </div>
+    </section>
+
+    <section class="simple-page">
+        <h1>Why People Love Kerala</h1>
+        <p>Many visitors choose Kerala for its peaceful atmosphere, scenic views, and variety of travel experiences in one state.</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kerala Tourism. All rights reserved.</p>
+    </footer>
+</body>
+</html>

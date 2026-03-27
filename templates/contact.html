@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Kerala Tourism</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="logo">Kerala Tourism</div>
+        <ul class="nav-links">
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('destinations') }}">Destinations</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+            <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="simple-page page-banner">
+        <span class="section-tag">Get In Touch</span>
+        <h1>Contact Us</h1>
+        <p>We would love to help you explore Kerala and choose the right destination for your trip.</p>
+    </section>
+
+    {% if message %}
+    <section class="message-banner">
+        <p>{{ message }}</p>
+    </section>
+    {% endif %}
+
+    <section class="contact-layout">
+        <div class="contact-card">
+            <h3>Email</h3>
+            <p>keralatourism@example.com</p>
+        </div>
+        <div class="contact-card">
+            <h3>Phone</h3>
+            <p>+91 98765 43210</p>
+        </div>
+        <div class="contact-card">
+            <h3>Location</h3>
+            <p>Thiruvananthapuram, Kerala</p>
+        </div>
+    </section>
+
+    <section class="contact-form-wrap">
+        <form method="post" action="{{ url_for('submit') }}" class="contact-form">
+            <h2>Send a Message</h2>
+            <input type="text" name="name" placeholder="Your Name" required>
+            <input type="email" name="email" placeholder="Your Email" required>
+            <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit" class="view-more-btn">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kerala Tourism. All rights reserved.</p>
+    </footer>
+</body>
+</html>

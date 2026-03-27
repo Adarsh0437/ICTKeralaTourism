@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Kovalam beach illustration</title>
+  <desc id="desc">Beach scene with sea, sand, lighthouse, and palm tree representing Kovalam.</desc>
+  <rect width="800" height="500" fill="#dff5ff"/>
+  <circle cx="640" cy="90" r="40" fill="#ffd76a"/>
+  <rect y="230" width="800" height="130" fill="#68bde8"/>
+  <path d="M0 355 C120 330, 240 340, 360 360 C500 340, 640 345, 800 370 L800 500 L0 500 Z" fill="#f4d9a6"/>
+  <path d="M0 270 C95 255, 190 255, 290 270 C390 255, 510 255, 800 275" stroke="#b9ecff" stroke-width="7" fill="none"/>
+  <rect x="120" y="200" width="16" height="150" fill="#7b552f"/>
+  <path d="M128 188 C108 202, 100 228, 114 250 C135 238, 149 212, 128 188 Z" fill="#2f8b57"/>
+  <path d="M128 188 C148 202, 158 228, 144 250 C124 238, 110 212, 128 188 Z" fill="#2f8b57"/>
+  <rect x="600" y="170" width="24" height="130" fill="#ffffff"/>
+  <rect x="600" y="190" width="24" height="18" fill="#e95b4f"/>
+  <rect x="600" y="228" width="24" height="18" fill="#e95b4f"/>
+  <path d="M592 170 L632 170 L612 135 Z" fill="#444b54"/>
+  <rect x="594" y="300" width="36" height="35" fill="#6c7a89"/>
+  <text x="36" y="58" font-family="Arial, sans-serif" font-size="34" fill="#22543d" font-weight="bold">Kovalam</text>
+</svg>

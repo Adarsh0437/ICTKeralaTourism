@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kerala Tourism</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="logo">Kerala Tourism</div>
+        <ul class="nav-links">
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('destinations') }}">Destinations</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+            <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">God's Own Country</span>
+            <h1>Welcome to Kerala Tourism</h1>
+            <p>Plan a peaceful escape through misty hills, calm backwaters, sunny beaches, and unforgettable culture.</p>
+            <div class="hero-actions">
+                <a href="{{ url_for('destinations') }}" class="view-more-btn">Explore Destinations</a>
+                <a href="{{ url_for('about') }}" class="secondary-btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <span class="section-tag">Why Visit Kerala</span>
+        <h2>About Kerala Tourism</h2>
+        <p>Kerala is famous for its backwaters, hills, beaches, greenery, and traditional culture. It is a wonderful place for travel and relaxation.</p>
+        <div class="highlight-grid">
+            <div class="highlight-box">
+                <h3>Hill Stations</h3>
+                <p>Fresh air, tea gardens, and cool mountain views.</p>
+            </div>
+            <div class="highlight-box">
+                <h3>Backwaters</h3>
+                <p>Relaxing houseboats and peaceful village canals.</p>
+            </div>
+            <div class="highlight-box">
+                <h3>Beaches</h3>
+                <p>Golden sand, sea breeze, and beautiful sunsets.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="destinations-section" id="destinations">
+        <span class="section-tag">Top Picks</span>
+        <h2>Featured Destinations</h2>
+        <div class="destination-grid">
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/munnar.svg') }}" alt="Munnar hills and tea gardens">
+                <div class="card-content">
+                    <span class="card-label">Hill Station</span>
+                    <h3>Munnar</h3>
+                    <p>Munnar is famous for its rolling tea plantations, cool weather, misty mountains, and peaceful views.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/alleppey.svg') }}" alt="Alleppey backwaters">
+                <div class="card-content">
+                    <span class="card-label">Backwaters</span>
+                    <h3>Alleppey</h3>
+                    <p>Alleppey is known for its beautiful backwaters, houseboat cruises, coconut trees, and relaxing village life.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/kovalam.svg') }}" alt="Kovalam beach">
+                <div class="card-content">
+                    <span class="card-label">Beach</span>
+                    <h3>Kovalam</h3>
+                    <p>Kovalam offers sandy beaches, gentle waves, fresh seafood, and a perfect setting for a calm holiday.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="button-wrap">
+            <a href="{{ url_for('destinations') }}" class="view-more-btn">View More</a>
+        </div>
+    </section>
+
+    <section class="cta-strip">
+        <div>
+            <h2>Start your Kerala journey today</h2>
+            <p>Discover places to relax, explore, and enjoy memorable moments.</p>
+        </div>
+        <a href="{{ url_for('contact') }}" class="secondary-btn light-btn">Contact Us</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kerala Tourism. All rights reserved.</p>
+    </footer>
+</body>
+</html>

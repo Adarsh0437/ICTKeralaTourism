@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="title desc">
+  <title id="title">Munnar hills illustration</title>
+  <desc id="desc">Green hills and tea garden rows representing Munnar.</desc>
+  <rect width="800" height="500" fill="#dff4ff"/>
+  <circle cx="640" cy="90" r="42" fill="#ffd76a"/>
+  <path d="M0 270 C120 220, 210 230, 320 290 C420 230, 540 220, 800 290 L800 500 L0 500 Z" fill="#74b66a"/>
+  <path d="M0 330 C140 270, 260 300, 380 350 C500 290, 620 300, 800 340 L800 500 L0 500 Z" fill="#4d8d52"/>
+  <path d="M120 320 C165 305, 220 310, 270 335" stroke="#d8f0bf" stroke-width="8" fill="none"/>
+  <path d="M105 355 C160 335, 235 345, 295 370" stroke="#d8f0bf" stroke-width="8" fill="none"/>
+  <path d="M330 310 C385 290, 455 300, 520 330" stroke="#d8f0bf" stroke-width="8" fill="none"/>
+  <path d="M315 345 C385 325, 470 340, 545 370" stroke="#d8f0bf" stroke-width="8" fill="none"/>
+  <path d="M520 250 L560 170 L600 250 Z" fill="#5d6d7e"/>
+  <path d="M555 190 L575 160 L595 190 Z" fill="#eef7ff"/>
+  <text x="36" y="58" font-family="Arial, sans-serif" font-size="34" fill="#1f5130" font-weight="bold">Munnar</text>
+</svg>

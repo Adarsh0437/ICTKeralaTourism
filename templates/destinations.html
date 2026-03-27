@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations - Kerala Tourism</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <nav>
+        <div class="logo">Kerala Tourism</div>
+        <ul class="nav-links">
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('destinations') }}">Destinations</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+            <li><a href="{{ url_for('contact') }}">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="simple-page page-banner">
+        <span class="section-tag">Travel Guide</span>
+        <h1>Popular Destinations</h1>
+        <p>Explore some of the most loved places in Kerala for hills, backwaters, and beach experiences.</p>
+    </section>
+
+    <section class="destinations-section">
+        <div class="destination-grid">
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/munnar.svg') }}" alt="Munnar hills and tea gardens">
+                <div class="card-content">
+                    <span class="card-label">Hill Station</span>
+                    <h3>Munnar</h3>
+                    <p>Munnar is a beautiful hill station with tea gardens, cool climate, and green mountain views.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/alleppey.svg') }}" alt="Alleppey backwaters">
+                <div class="card-content">
+                    <span class="card-label">Backwaters</span>
+                    <h3>Alleppey</h3>
+                    <p>Alleppey is famous for houseboats, backwaters, and peaceful water-side scenery.</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="{{ url_for('static', filename='images/kovalam.svg') }}" alt="Kovalam beach">
+                <div class="card-content">
+                    <span class="card-label">Beach</span>
+                    <h3>Kovalam</h3>
+                    <p>Kovalam is a well-known beach destination with sea views, fresh air, and a calm atmosphere.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="info-panel">
+        <div class="info-card">
+            <h3>Best For</h3>
+            <p>Munnar for cool weather, Alleppey for houseboats, and Kovalam for a beach holiday.</p>
+        </div>
+        <div class="info-card">
+            <h3>Travel Mood</h3>
+            <p>Relaxing, scenic, and perfect for family trips, couples, and nature lovers.</p>
+        </div>
+        <div class="info-card">
+            <h3>Best Season</h3>
+            <p>October to March is a comfortable time to explore most parts of Kerala.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Kerala Tourism. All rights reserved.</p>
+    </footer>
+</body>
+</html>

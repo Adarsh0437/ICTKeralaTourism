@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Kerala scenic background</title>
+  <desc id="desc">A scenic Kerala landscape with hills, backwaters, palm trees, and sunset colors.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd6a5"/>
+      <stop offset="45%" stop-color="#ffc38a"/>
+      <stop offset="100%" stop-color="#f7efe1"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5bb6c8"/>
+      <stop offset="100%" stop-color="#2f7b8f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#sky)"/>
+  <circle cx="1240" cy="165" r="82" fill="#ffdc7b"/>
+  <path d="M0 420 C180 310, 390 330, 610 420 C770 320, 980 320, 1160 410 C1320 330, 1450 340, 1600 400 L1600 900 L0 900 Z" fill="#88b26f"/>
+  <path d="M0 510 C160 430, 360 440, 560 520 C760 430, 970 450, 1180 525 C1360 470, 1490 480, 1600 520 L1600 900 L0 900 Z" fill="#4f8757"/>
+  <rect y="560" width="1600" height="340" fill="url(#water)"/>
+  <path d="M0 610 C180 585, 340 585, 520 610 C710 635, 860 635, 1040 610 C1230 580, 1410 580, 1600 610" stroke="#9de1ee" stroke-width="8" fill="none" opacity="0.7"/>
+  <path d="M0 680 C180 655, 340 655, 520 680 C710 705, 860 705, 1040 680 C1230 650, 1410 650, 1600 680" stroke="#9de1ee" stroke-width="8" fill="none" opacity="0.55"/>
+  <path d="M560 605 L1010 605 L940 700 L625 700 Z" fill="#6c4627"/>
+  <path d="M680 520 C735 455, 850 455, 915 520 L915 605 L680 605 Z" fill="#a86a34"/>
+  <rect x="720" y="550" width="44" height="55" fill="#f7e4bf"/>
+  <rect x="780" y="550" width="44" height="55" fill="#f7e4bf"/>
+  <rect x="840" y="550" width="44" height="55" fill="#f7e4bf"/>
+  <rect x="150" y="400" width="24" height="160" fill="#6f4b2d"/>
+  <path d="M162 380 C120 410, 110 470, 138 530 C178 505, 205 445, 162 380 Z" fill="#2d7c4f"/>
+  <path d="M162 380 C204 410, 214 470, 186 530 C146 505, 119 445, 162 380 Z" fill="#2d7c4f"/>
+  <rect x="1365" y="395" width="24" height="165" fill="#6f4b2d"/>
+  <path d="M1377 375 C1335 405, 1325 465, 1353 525 C1393 500, 1420 440, 1377 375 Z" fill="#2d7c4f"/>
+  <path d="M1377 375 C1419 405, 1429 465, 1401 525 C1361 500, 1334 440, 1377 375 Z" fill="#2d7c4f"/>
+</svg>
