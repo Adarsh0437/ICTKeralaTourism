@@ -1,8 +1,11 @@
 import csv
+import os
 from pathlib import Path
 
 from flask import Flask, render_template,url_for, request,redirect
 app = Flask(__name__)
+DATA_DIR = Path(os.getenv("DATA_DIR", "data"))
+DATA_DIR.mkdir(exist_ok=True)
 
 @app.route('/')
 def home():
@@ -38,7 +41,7 @@ def details(category, prodid):
 def submit():
     form_data = request.form.to_dict()
     print(form_data)
-    csv_file = Path("contact_submissions.csv")
+    csv_file = DATA_DIR / "contact_submissions.csv"
     file_exists = csv_file.exists()
 
     with csv_file.open('a', newline='', encoding='utf-8') as file:
